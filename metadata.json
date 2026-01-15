@@ -1,0 +1,8 @@
+
+{
+  "name": "Thierno Ngom - Full Stack & IoT Portfolio",
+  "description": "Professional portfolio for Thierno Ngom, a senior Full Stack and IoT Developer specializing in connected systems and modern web applications.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
